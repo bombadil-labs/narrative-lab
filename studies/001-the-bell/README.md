@@ -1,6 +1,6 @@
 # N001 · The Bell
 
-**Open study.** [Read the scene first.](SCENE.md) The director wrote the scene and the interpretations below. No independent readings have been collected.
+**Open study.** [Read the scene first.](SCENE.md) The director wrote the scene and the interpretations below. One independent first reading, by an AI reader given only the scene, was collected on 27 December 2026. It is unreviewed, and its text is not in this repository.
 
 ## The wager
 
